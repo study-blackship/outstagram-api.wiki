@@ -16,7 +16,7 @@
   - hotfix : `main`(배포 가능한 상태)에서 긴급하게 수정을 해야할 경우 `main`로부터 분기, 초기에는 사용 x
   - release : 이번 출시 버전을 준비하는 브랜치, 초기에는 사용 x
 
-- example : `feature/2/login`
+- example : `feature/2/login`, `feature/signup`
 
 ## Commit Convention
 
