@@ -1,5 +1,3 @@
-# Domain Design
-
 ## Event Storming
 
 - 도메인 중심의 설계를 하기 위해서 팀 구성원이 모두 모여서 이벤트 스토밍을 진행
