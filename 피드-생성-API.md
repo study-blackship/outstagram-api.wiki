@@ -14,6 +14,10 @@ Authorization: Bearer ${ACCESS_TOKEN}
 
 Name | Type | Description | Required
 --|--|--|--
+imageUrl | String | 이미지 URL | O
+content | String | 내용 | O
+position | String | 위치 | X
+tag | String | 사용자 태그 | X
 
 ## Response
 
