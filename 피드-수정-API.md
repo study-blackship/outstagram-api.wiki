@@ -5,7 +5,7 @@
 ### URL
 
 ```http
-POST /feed/{feedId} HTTP/1.1
+POST /feeds/{feedId} HTTP/1.1
 Host: api.outstagram.com
 Authorization: Bearer ${ACCESS_TOKEN}
 ```
@@ -14,6 +14,9 @@ Authorization: Bearer ${ACCESS_TOKEN}
 
 Name | Type | Description | Required
 --|--|--|--
+content | String | 내용 | O
+position | String | 위치 | X
+tag | String | 사용자 태그 | X
 
 ## Response
 
