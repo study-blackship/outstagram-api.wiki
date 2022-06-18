@@ -8,7 +8,7 @@
 
 ### API Specification
 - [[공통 규격]]
-- [[프로필 조회 GET /users/{userId}]]
+- [[프로필 조회 API]]
 - [[프로필 수정 PUT /users/{userId}]]
 - [[로그아웃 POST /logout]]
 - [[피드 저장 POST /save]]
